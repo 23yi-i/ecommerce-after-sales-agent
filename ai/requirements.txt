@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+langgraph>=0.6,<1
+langgraph-checkpoint-sqlite
+langgraph-checkpoint-postgres
+psycopg[binary]>=3.2,<4
+rank-bm25
+qdrant-client
+openai

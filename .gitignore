@@ -1,0 +1,11 @@
+.venv/
+.deps/
+__pycache__/
+.env
+*.db*
+*.log
+**/node_modules/
+**/target/
+**/dist/
+
+**/data/
